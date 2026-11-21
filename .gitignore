@@ -6,4 +6,4 @@ data/
 *.db-wal
 *.db-shm
 coverage/
-.env
+config.bat
